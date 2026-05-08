@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>About</title>
+</head>
+<body>
+
+<h1>👤 About Me</h1>
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="contact.html">Contact</a> |
+  <a href="chain.html">Chain of Command</a>
+</nav>
+
+<p>This is my about page. I am learning web development.</p>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Contact</title>
+</head>
+<body>
+
+<h1>📞 Contact</h1>
+
+<nav>
+  <a href="index.html">Home</a> |
+  <a href="about.html">About</a> |
+  <a href="contact.html">Contact</a> |
+  <a href="chain.html">Chain of Command</a>
+</nav>
+
+<p>Email: example@email.com</p>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Chain of Command</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    :root {
+      --bg: #1e1f22;
+      --panel: #2b2d31;
+      --panel-2: #313338;
+      --text: #ffffff;
+      --muted: #b5bac1;
+      --accent: #5865f2;
+
+      --owner: #f23f42;
+      --staff: #3ba55c;
+      --admin: #faa81a;
+      --mod: #5865f2;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* NAVBAR */
+    nav {
+      position: sticky;
+      top: 0;
+      background: var(--panel);
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #000;
+    }
+
+    nav a {
+      color: var(--muted);
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--accent);
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 25px 10px;
+      background: linear-gradient(135deg, #2b2d31, #1e1f22);
+    }
+
+    header h1 {
+      margin: 0;
+      color: var(--accent);
+      font-size: 28px;
+    }
+
+    header p {
+      color: var(--muted);
+      margin-top: 5px;
+    }
+
+    /* CONTAINER */
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+    }
+
+    /* SECTION */
+    .section {
+      margin-bottom: 25px;
+    }
+
+    .section-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin: 20px 0 10px;
+      letter-spacing: 1px;
+    }
+
+    /* ROLE CARD */
+    .role {
+      background: var(--panel);
+      padding: 14px 16px;
+      margin: 8px 0;
+      border-radius: 10px;
+      border-left: 5px solid var(--accent);
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .role:hover {
+      background: var(--panel-2);
+      transform: translateX(4px);
+    }
+
+    .role span {
+      font-weight: bold;
+    }
+
+    .tag {
+      font-size: 11px;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: #000;
+      color: var(--muted);
+    }
+
+    /* COLORS */
+    .owner { border-left-color: var(--owner); }
+    .staff { border-left-color: var(--staff); }
+    .admin { border-left-color: var(--admin); }
+    .mod { border-left-color: var(--mod); }
+
+    /* MOBILE */
+    @media (max-width: 600px) {
+      .role {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="chain.html">Staff</a>
+</nav>
+
+<header>
+  <h1>🧠 Staff Team</h1>
+  <p>Chain of Command</p>
+</header>
+
+<div class="container">
+
+  <!-- OWNERS -->
+  <div class="section">
+    <div class="section-title">👑 Ownership</div>
+
+    <div class="role owner"><span>Overseer</span><div class="tag">Owner</div></div>
+    <div class="role owner"><span>Deputy Overseer</span><div class="tag">Owner</div></div>
+  </div>
+
+  <!-- STAFF -->
+  <div class="section">
+    <div class="section-title">🟢 Staff</div>
+
+    <div class="role staff"><span>Founder</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Co Founder</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Assistant Founder</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Community Overseer</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Chief Of Staff</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Vice Chief Of Staff</span><div class="tag">Staff</div></div>
+    <div class="role staff"><span>Trial Board Of HRs</span><div class="tag">Staff</div></div>
+  </div>
+
+  <!-- ADMIN -->
+  <div class="section">
+    <div class="section-title">🟡 Administration</div>
+
+    <div class="role admin"><span>Supervisor Administrator</span><div class="tag">Admin</div></div>
+    <div class="role admin"><span>Head Administrator</span><div class="tag">Admin</div></div>
+    <div class="role admin"><span>Senior Administration</span><div class="tag">Admin</div></div>
+    <div class="role admin"><span>Junior Administrator</span><div class="tag">Admin</div></div>
+    <div class="role admin"><span>Administrator</span><div class="tag">Admin</div></div>
+  </div>
+
+  <!-- MOD -->
+  <div class="section">
+    <div class="section-title">🔵 Moderation</div>
+
+    <div class="role mod"><span>Lead Moderator</span><div class="tag">Mod</div></div>
+    <div class="role mod"><span>Senior Moderator</span><div class="tag">Mod</div></div>
+    <div class="role mod"><span>Moderator</span><div class="tag">Mod</div></div>
+    <div class="role mod"><span>Moderator In Training</span><div class="tag">Mod</div></div>
+  </div>
+
+</div>
+
+</body>
+</html>
